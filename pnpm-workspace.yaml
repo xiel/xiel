@@ -6,7 +6,7 @@ overrides:
   '@babel/runtime': '7.29.20'
   '@babel/runtime-corejs3': '7.29.20'
   '@babel/traverse': '^7.23.2'
-  'brace-expansion': '1.1.22'
+  'brace-expansion': '5.1.6'
   'minimist': '^1.2.6'
   'minimatch': '^11.0.0'
   'cross-spawn': '^7.0.5'
