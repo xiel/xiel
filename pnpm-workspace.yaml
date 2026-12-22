@@ -18,5 +18,5 @@ overrides:
   'js-yaml': '5.6.1'
   'micromatch': '4.0.8'
   'nanoid': '6.0.2'
-  'picomatch': '^2.3.2'
+  'picomatch': '^4.0.0'
   'yaml': '1.10.3'
