@@ -19,4 +19,4 @@ overrides:
   'micromatch': '4.0.8'
   'nanoid': '6.0.2'
   'picomatch': '^4.0.0'
-  'yaml': '1.10.3'
+  'yaml': '2.9.1'
