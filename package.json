@@ -21,7 +21,7 @@
     "embla-carousel-react": "9.0.0-rc04",
     "embla-carousel-wheel-gestures": "9.0.0-rc02",
     "http-proxy-middleware": "4.2.2",
-    "i18next": "^26.7.2",
+    "i18next": "^27.0.0",
     "next": "16.5.3",
     "normalize.css": "^8.0.1",
     "polished": "^4.3.1",
