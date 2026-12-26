@@ -46,7 +46,7 @@
     "eslint-config-next": "16.5.3",
     "eslint-plugin-simple-import-sort": "^14.0.0",
     "eslint-plugin-unused-imports": "^4.4.1",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.0"
   },
   "svgr": {
     "ref": true,
