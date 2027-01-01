@@ -15,7 +15,7 @@ overrides:
   'svgo': '^4.0.0'
   'flatted': '^3.4.0'
   'follow-redirects': '1.16.3'
-  'js-yaml': '5.6.1'
+  'js-yaml': '5.7.0'
   'micromatch': '4.0.8'
   'nanoid': '6.0.2'
   'picomatch': '^4.0.0'
