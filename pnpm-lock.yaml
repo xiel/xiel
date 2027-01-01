@@ -195,7 +195,7 @@ overrides:
   svgo: ^4.0.0
   flatted: ^3.4.0
   follow-redirects: 1.16.3
-  js-yaml: 5.6.1
+  js-yaml: 5.7.0
   micromatch: 4.0.8
   nanoid: 6.0.2
   picomatch: ^4.0.0
@@ -2011,8 +2011,8 @@ packages:
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
-  js-yaml@5.6.1:
-    resolution: {integrity: sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==}
+  js-yaml@5.7.0:
+    resolution: {integrity: sha512-CA3rknHSGShsUUTKqxYOFiED5LyEVufr5trNeTW7N3Ex+blpzZ4q7z0Ltqal0mZBoJYpWr++A89Rz6JSTPTaEg==}
     hasBin: true
 
   jsesc@3.1.0:
@@ -3697,7 +3697,7 @@ snapshots:
   cosmiconfig@8.3.6(typescript@6.0.3):
     dependencies:
       import-fresh: 3.3.1
-      js-yaml: 5.6.1
+      js-yaml: 5.7.0
       parse-json: 5.2.0
       path-type: 4.0.0
     optionalDependencies:
@@ -4507,7 +4507,7 @@ snapshots:
 
   js-tokens@4.0.0: {}
 
-  js-yaml@5.6.1:
+  js-yaml@5.7.0:
     dependencies:
       argparse: 3.0.4
 
